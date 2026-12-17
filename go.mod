@@ -3,7 +3,7 @@ module github.com/topicusonderwijs/maintenance-exporter
 go 1.24.0
 
 require (
-	github.com/VictoriaMetrics/metrics v1.45.0
+	github.com/VictoriaMetrics/metrics v1.45.1
 	github.com/fsnotify/fsnotify v1.10.1
 	github.com/go-co-op/gocron/v2 v2.23.2
 	github.com/sirupsen/logrus v1.10.2
